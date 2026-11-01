@@ -34,17 +34,19 @@
 
 
 
+## 🌐 Social media
 
-## 🌐 Social Media
-
-<p align="center">
-  <a href="https://stepik.org/users/677636941/profile" target="_blank"><img src="Stepik.svg" height="35"alt="Stepik" style="vertical-align: middle;"/></a>
- &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://tiktok.com/@prityxo" target="_blank"><img src="Tiktok.svg" height="45" alt="TikTok" style="vertical-align: middle;"/></a>
-   &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
- <a href="https://t.me/@snown999" target="_blank"><img src="Telegram.svg" height="35" alt="Telegram" style="vertical-align: middle;"/></a>
-</p>
-<br>
+<div align="center">
+  <a href="https://t.me/snown999" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" style="margin: 4px;"/>
+  </a>
+  <a href="https://tiktok.com/@prityxo" target="_blank">
+    <img src="https://img.shields.io/badge/TikTok-010101?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" style="margin: 4px;"/>
+  </a>
+  <a href="https://stepik.org/users/677636941/profile" target="_blank">
+    <img src="https://img.shields.io/badge/Stepik-4ADE80?style=for-the-badge&logoColor=white" alt="Stepik" style="margin: 4px;"/>
+  </a>
+</div>
 
 <div align="center">
   <img src="wave-footer.svg" width="100%" alt="wersennyy footer" />
