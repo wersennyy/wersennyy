@@ -14,7 +14,7 @@
  
 ## 👤 About Me
 ### 🖥️ My Tech Profile
-*    **Age:** 15-year-old student & tech enthusiast.
+*    **Age:** 16-year-old student & tech enthusiast.
 *    **Main Goal:** Mastering advanced network architectures, Linux administration, and full-stack development to build secure, scalable open-source projects.
 *    **Favorite OS:** Linux (`Ubuntu`, `Debian`).
 *    **WM & Ricing:** Crafting custom, polished setups and configurations for `Hyprland`. 
