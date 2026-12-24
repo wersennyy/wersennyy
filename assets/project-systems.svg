@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="250" viewBox="0 0 590 250" role="img" aria-labelledby="title desc">
+<title id="title">Linux &amp; networking</title><desc id="desc">Practical notes on configuring a self-hosted server and networking.</desc>
+<rect x="1" y="1" width="588" height="248" rx="18" fill="#15151A" stroke="#303038"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><text x="28" y="38" font-size="13" fill="#8B8B96" font-weight="400" letter-spacing="1.2">02 / PRACTICAL NOTES</text><text x="28" y="91" font-size="30" fill="#F5F5F5" font-weight="600" letter-spacing="0">Linux &amp; networking</text><text x="28" y="130" font-size="21" fill="#B0B0B8" font-weight="400" letter-spacing="0">Server setup and deployment.</text><text x="28" y="162" font-size="21" fill="#B0B0B8" font-weight="400" letter-spacing="0">A hands-on configuration guide.</text><text x="28" y="215" font-size="14" fill="#E8FF4A" font-weight="400" letter-spacing="0.3">LINUX · BASH · NETWORKING</text><path d="M534 207h15m-6-6 6 6-6 6" fill="none" stroke="#E8FF4A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
