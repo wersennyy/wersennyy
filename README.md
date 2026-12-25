@@ -3,8 +3,6 @@
 </div>
 
 I'm a student developer building tools for notes, automation, and Linux workflows.
-My current project is **[VaultMind](https://github.com/wersennyy/vaultmind)**,
-a local semantic search plugin available in Obsidian Community Plugins.
 I'm working toward **MLOps**, learning machine learning through practical projects.
 
 My main development machine is a **MacBook Pro 14″**.
@@ -13,8 +11,7 @@ My main development machine is a **MacBook Pro 14″**.
 <summary>По-русски</summary>
 
 Я учусь разработке и делаю проекты на Python и TypeScript. Интересуюсь Linux,
-автоматизацией и машинным обучением. Сейчас развиваю VaultMind — плагин для
-поиска заметок по смыслу, опубликованный в каталоге Obsidian. Моя цель — двигаться
+автоматизацией и машинным обучением. Моя цель — двигаться
 в MLOps, постепенно укрепляя знания и применяя их в своих проектах.
 
 Мой основной рабочий ноутбук — **MacBook Pro 14″**.
