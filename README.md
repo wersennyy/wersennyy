@@ -3,6 +3,7 @@
 </div>
 
 I'm a student developer building tools for notes, automation, and Linux workflows.
+I spend a lot of time working with **AI tools**, exploring their capabilities and using them in my projects.
 I'm working toward **MLOps**, learning machine learning through practical projects.
 
 My main development machine is a **MacBook Pro 14″**.
@@ -11,8 +12,9 @@ My main development machine is a **MacBook Pro 14″**.
 <summary>По-русски</summary>
 
 Я учусь разработке и делаю проекты на Python и TypeScript. Интересуюсь Linux,
-автоматизацией и машинным обучением. Моя цель — двигаться
-в MLOps, постепенно укрепляя знания и применяя их в своих проектах.
+автоматизацией и машинным обучением. Много времени работаю с **ИИ-инструментами**:
+изучаю их возможности и применяю в своих проектах. Моя цель — двигаться
+в MLOps, постепенно укрепляя знания и применяя их на практике.
 
 Мой основной рабочий ноутбук — **MacBook Pro 14″**.
 
