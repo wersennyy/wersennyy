@@ -2,30 +2,25 @@
   <img src="wave-header.svg" width="100%" alt="wersennyy header" />
 </div>
 
-I'm a student developer building tools for notes, automation, and Linux workflows.
-I use **AI tools** in software development.
-I'm working toward **MLOps**, learning machine learning through practical projects.
+<p align="center">
+  <img src="assets/setup-mac.svg" width="590" alt="Current setup — MacBook Pro 14-inch, macOS" />
+</p>
 
-My main development machine is a **MacBook Pro 14″**.
-
-<details>
-<summary>По-русски</summary>
-
-Я учусь разработке и делаю проекты на Python и TypeScript. Интересуюсь Linux,
-автоматизацией и машинным обучением. Применяю **ИИ-инструменты** в разработке.
-Моя цель — двигаться
-в MLOps, постепенно укрепляя знания и применяя их на практике.
-
-Мой основной рабочий ноутбук — **MacBook Pro 14″**.
-
-</details>
-
-### Toolkit & direction
+### Skills & interests
 
 <p align="center">
-  <img src="assets/skills-code.svg" width="32%" alt="Working with Python, TypeScript, Git, GitHub Actions, SQLite and CLI tools" />
-  <img src="assets/skills-systems.svg" width="32%" alt="Exploring Linux, Bash, Ubuntu, Debian, Hyprland and networking" />
-  <img src="assets/skills-learning.svg" width="32%" alt="Currently learning machine learning, embeddings, ONNX and MLOps fundamentals" />
+  <img src="assets/skills-systems.svg" width="400" alt="Linux and terminal — Debian, Arch, Ubuntu, GNOME, Hyprland, shell and CLI workflows" />
+  <img src="assets/skills-network.svg" width="400" alt="Networking and cybersecurity — VPNs, allowlists and networking knowledge" />
+</p>
+
+<p align="center">
+  <img src="assets/skills-code.svg" width="400" alt="Languages — Python, JavaScript, HTML and CSS" />
+  <img src="assets/skills-git.svg" width="400" alt="Git and GitHub — version control and repository workflows" />
+</p>
+
+<p align="center">
+  <img src="assets/skills-learning.svg" width="400" alt="Currently developing skills — artificial intelligence, machine learning and MLOps" />
+  <img src="assets/skills-arduino.svg" width="400" alt="Practical experience working with Arduino" />
 </p>
 
 ### Selected work
