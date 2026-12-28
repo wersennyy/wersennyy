@@ -9,17 +9,17 @@
 ### Skills & interests
 
 <p align="center">
-  <img src="assets/skills-systems.svg" width="400" alt="Linux and terminal — Debian, Arch, Ubuntu, GNOME, Hyprland, shell and CLI workflows" />
+  <img src="assets/skills-linux.svg" width="400" alt="Linux and terminal — Debian, Arch, Ubuntu, GNOME, Hyprland, shell and CLI workflows" />
   <img src="assets/skills-network.svg" width="400" alt="Networking and cybersecurity — VPNs, allowlists and networking knowledge" />
 </p>
 
 <p align="center">
-  <img src="assets/skills-code.svg" width="400" alt="Languages — Python, JavaScript, HTML and CSS" />
+  <img src="assets/skills-languages.svg" width="400" alt="Languages — Python, JavaScript, HTML and CSS" />
   <img src="assets/skills-git.svg" width="400" alt="Git and GitHub — version control and repository workflows" />
 </p>
 
 <p align="center">
-  <img src="assets/skills-learning.svg" width="400" alt="Currently developing skills — artificial intelligence, machine learning and MLOps" />
+  <img src="assets/skills-ai.svg" width="400" alt="Currently developing skills — artificial intelligence, machine learning and MLOps" />
   <img src="assets/skills-arduino.svg" width="400" alt="Practical experience working with Arduino" />
 </p>
 

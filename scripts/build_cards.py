@@ -54,7 +54,7 @@ def build_skills():
     body = pill(28, 86, "Debian", 112) + pill(150, 86, "Arch", 88) + pill(248, 86, "Ubuntu", 112)
     body += pill(28, 132, "GNOME", 100) + pill(138, 132, "Hyprland", 142)
     body += text(28, 195, "Shell · CLI workflows", 18, "#B0B0B8")
-    skill_card("skills-systems.svg", "Linux & terminal",
+    skill_card("skills-linux.svg", "Linux & terminal",
                "Strong skills in Linux and terminal workflows. Experience with Debian, Arch, Ubuntu, GNOME and Hyprland.",
                "terminal", body, "CORE SKILLS")
 
@@ -68,7 +68,7 @@ def build_skills():
     body = pill(28, 86, "Python", 112) + pill(150, 86, "JavaScript", 160)
     body += pill(28, 132, "HTML", 88) + pill(126, 132, "CSS", 78)
     body += text(28, 195, "Languages I work with", 18, "#B0B0B8")
-    skill_card("skills-code.svg", "Code",
+    skill_card("skills-languages.svg", "Code",
                "Languages: Python, JavaScript, HTML and CSS.",
                "code", body, "LANGUAGES")
 
@@ -82,7 +82,7 @@ def build_skills():
     body = pill(28, 86, "AI", 66) + pill(104, 86, "ML", 66) + pill(180, 86, "MLOps", 100)
     body += text(28, 158, "Learning through practice", 23, "#E4E4EA")
     body += text(28, 190, "Actively developing my skills", 18, "#B0B0B8")
-    skill_card("skills-learning.svg", "AI & MLOps",
+    skill_card("skills-ai.svg", "AI & MLOps",
                "Currently developing skills in artificial intelligence, machine learning and MLOps.",
                "ai", body, "CURRENTLY LEARNING")
 
