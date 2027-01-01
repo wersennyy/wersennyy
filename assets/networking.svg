@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="211" viewBox="0 0 408 211" role="img" aria-labelledby="title desc">
+<title id="title">Linux &amp; networking</title><desc id="desc">Practical notes on configuring a self-hosted server and networking.</desc>
+<defs><clipPath id="frame"><rect width="408" height="211" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="408" height="211" fill="url(#project)"/>
+<defs><linearGradient id="project" x1="0" y1="1" x2="1" y2="0"><stop offset="0.00" stop-color="#edf5ff"/><stop offset="0.50" stop-color="#f5faff"/><stop offset="1.00" stop-color="#cae4ff"/></linearGradient></defs><g opacity=".17" fill="none" stroke="#5998df"><circle cx="404" cy="163" r="84"/><circle cx="404" cy="163" r="98"/><circle cx="404" cy="163" r="112"/><circle cx="404" cy="163" r="126"/><circle cx="404" cy="163" r="140"/><circle cx="404" cy="163" r="154"/><circle cx="404" cy="163" r="168"/><circle cx="404" cy="163" r="182"/></g><text x="23" y="32" font-family="Menlo,Consolas,monospace" font-size="11" fill="#1059be" font-weight="700" letter-spacing="0.8" text-anchor="start">02 / PRACTICAL NOTES</text>
+<text x="22" y="79" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#0a2856" font-weight="700" letter-spacing="-1" text-anchor="start">Linux &amp; networking</text>
+<text x="23" y="116" font-family="Arial,Helvetica,sans-serif" font-size="15.5" fill="#415976" font-weight="400" letter-spacing="0" text-anchor="start">Server setup and deployment.</text>
+<text x="23" y="139" font-family="Arial,Helvetica,sans-serif" font-size="15.5" fill="#415976" font-weight="400" letter-spacing="0" text-anchor="start">A hands-on configuration guide.</text>
+<text x="23" y="187" font-family="Menlo,Consolas,monospace" font-size="11" fill="#1059be" font-weight="700" letter-spacing="0.8" text-anchor="start">LINUX · BASH · NETWORKING</text>
+<path d="M367 37l13-13m-13 0h13v13" fill="none" stroke="#0a2856" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(273 66)"><g transform="translate(0 42)"><path fill="#4088ed" d="M2 28v15l53 27V55Z"/>
+<path fill="#164793" d="M109 28v15L55 70V55Z"/>
+<path fill="#85bafa" d="M2 28 55 1 109 28 55 55Z"/>
+<path d="M11 40l14 7m7 3.5 2 1m5 2.5 2 1" fill="none" stroke="#e4f6ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M67 56l32-16" fill="none" stroke="#70b8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g transform="translate(0 21)"><path fill="#4088ed" d="M2 28v15l53 27V55Z"/>
+<path fill="#164793" d="M109 28v15L55 70V55Z"/>
+<path fill="#85bafa" d="M2 28 55 1 109 28 55 55Z"/>
+<path d="M11 40l14 7m7 3.5 2 1m5 2.5 2 1" fill="none" stroke="#e4f6ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M67 56l32-16" fill="none" stroke="#70b8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g transform="translate(0 0)"><path fill="#4088ed" d="M2 28v15l53 27V55Z"/>
+<path fill="#164793" d="M109 28v15L55 70V55Z"/>
+<path fill="#b6dafe" d="M2 28 55 1 109 28 55 55Z"/>
+<path d="M11 40l14 7m7 3.5 2 1m5 2.5 2 1" fill="none" stroke="#e4f6ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M67 56l32-16" fill="none" stroke="#70b8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g></g><rect x=".6" y=".6" width="406.8" height="209.8" rx="18" fill="none" stroke="#cfdef0" stroke-width="1.2"/>
+</svg>

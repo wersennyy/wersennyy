@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="266" height="72" viewBox="0 0 266 72" role="img" aria-labelledby="title desc">
+<title id="title">TikTok</title><desc id="desc">Open the existing TikTok profile</desc>
+<defs><clipPath id="frame"><rect width="266" height="72" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="266" height="72" fill="#f3f8ff"/>
+<g transform="translate(24 20)"><path d="M15 3H20Q21 10 28 10V15Q24 15 20 12V21A9 9 0 1 1 11 12V17A4 4 0 1 0 15 21Z" fill="none" stroke="#1059be" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="72" y="44" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#0a2856" font-weight="700" letter-spacing="-0.5" text-anchor="start">TikTok</text>
+<path d="M226 43l14-14m-13 0h13v13" fill="none" stroke="#1059be" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g><rect x=".6" y=".6" width="264.8" height="70.8" rx="18" fill="none" stroke="#cfdef0" stroke-width="1.2"/>
+</svg>
