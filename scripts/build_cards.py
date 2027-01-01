@@ -3,7 +3,7 @@
 from html import escape
 from pathlib import Path
 
-from orbit import footer, gradient, orbit, wordmark
+from artwork import footer, geometry, gradient
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets" / "midnight"
 ASSETS.mkdir(parents=True, exist_ok=True)
@@ -48,34 +48,39 @@ def card(name, width, height, title, description, body, background="#10151d", bo
 
 
 def build_cover():
-    for name, width, height in (("orbits.svg", 1200, 328), ("orbits-mobile.svg", 680, 280)):
+    for name, width, height in (("signal.svg", 1200, 360), ("signal-mobile.svg", 680, 300)):
         mobile = width == 680
-        cx = width // 2
-        artwork = orbit(width, height, 0.57 if mobile else 1, 44 if mobile else 0)
-        artwork += wordmark(cx, 56 if mobile else 86, 0.79 if mobile else 1)
+        left = 37 if mobile else 76
+        artwork = geometry(width, height, mobile)
         artwork += text(
-            cx,
-            146 if mobile else 208,
-            "ai · linux · networking",
-            21 if mobile else 23,
-            "#9bb2d4",
-            400,
-            1 if mobile else 1.8,
-            MONO,
-            "middle",
+            left - 3,
+            125 if mobile else 177,
+            "wersennyy",
+            57 if mobile else 78,
+            "#f4f6fb",
+            700,
+            -1.6 if mobile else -2.1,
         )
-        y = height - 39
+        artwork += text(
+            left,
+            166 if mobile else 230,
+            "ai · linux · networking",
+            23 if mobile else 29,
+            "#a2cdf7",
+            400,
+            0.75,
+        )
         if mobile:
-            artwork += text(cx, y - 34, "CURRENT SETUP", 16, "#899bb5", 700, 0.8, MONO, "middle")
-            setup_x = cx - 132
+            artwork += label(left, 226, "CURRENT SETUP", "#90a0b5", 16)
+            x, y = left, 259
         else:
-            artwork += label(cx - 218, y, "CURRENT SETUP", "#899bb5", 16)
-            artwork += stroke(f"M{cx - 67} {y - 16}v18", "#344259", 1.3)
-            setup_x = cx - 44
-        artwork += text(setup_x, y, "MacBook Pro", 21, SLATE)
-        artwork += text(setup_x + 133, y, "14″", 21, SLATE)
-        artwork += f'<circle cx="{setup_x + 176}" cy="{y - 7}" r="2" fill="#72829a"/>'
-        artwork += text(setup_x + 190, y, "macOS", 21, SLATE)
+            artwork += label(left, 304, "CURRENT SETUP", "#90a0b5", 15)
+            artwork += stroke("M221 290v16", "#3e495c", 1.2)
+            x, y = left + 165, 304
+        artwork += text(x, y, "MacBook Pro", 20, SLATE)
+        artwork += text(x + 132, y, "14″", 20, SLATE)
+        artwork += f'<circle cx="{x + 172}" cy="{y - 6}" r="2" fill="#718096"/>'
+        artwork += text(x + 187, y, "macOS", 20, SLATE)
         card(
             name,
             width,
@@ -83,9 +88,9 @@ def build_cover():
             "wersennyy — ai, linux, networking",
             "Main development machine: MacBook Pro 14-inch running macOS.",
             artwork,
-            "#070b12",
+            "#07090d",
             False,
-            20,
+            18,
         )
     card(
         "wave.svg",
