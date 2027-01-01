@@ -5,8 +5,8 @@ from pathlib import Path
 
 from orbit import footer, gradient, orbit
 
-ASSETS = Path(__file__).resolve().parents[1] / "assets"
-ASSETS.mkdir(exist_ok=True)
+ASSETS = Path(__file__).resolve().parents[1] / "assets" / "midnight"
+ASSETS.mkdir(parents=True, exist_ok=True)
 INK = "#e0e6f0"
 BLUE = "#80a5dc"
 SLATE = "#a1aec2"
@@ -44,34 +44,42 @@ def card(name, width, height, title, description, body, background="#10151d", bo
 {body}</g>{outline}
 </svg>
 '''
-    target = ASSETS if name == "public-activity.svg" else ASSETS / "midnight"
-    target.mkdir(exist_ok=True)
-    (target / name).write_text(svg, encoding="utf-8")
+    (ASSETS / name).write_text(svg, encoding="utf-8")
 
 
 def build_cover():
-    cover = orbit()
-    cover += text(60, 162, "wersennyy", 106, INK, 700, -5)
-    cover += text(67, 225, "ai · linux · networking", 32, BLUE, 400, 0, MONO)
-    cover += stroke("M69 276h495", LINE, 1.5)
-    cover += stroke("M73 331v-27q0-4 4-4h39q4 0 4 4v27M66 332h61l-4 4H70Z", BLUE, 2.5)
-    cover += stroke("M87 310l6 5-6 5m12 0h8", BLUE, 2)
-    cover += label(150, 307, "CURRENT SETUP", SLATE, 18)
-    cover += text(149, 342, "MacBook Pro", 28, INK, 700, -0.6)
-    cover += text(333, 342, "14″", 27, INK)
-    cover += stroke("M394 321v22", "#344259", 1.5)
-    cover += text(418, 342, "macOS", 27, SLATE)
-    card(
-        "cover.svg",
-        1200,
-        400,
-        "wersennyy — ai, linux, networking",
-        "Main development machine: MacBook Pro 14-inch running macOS.",
-        cover,
-        "#090c12",
-        True,
-        22,
-    )
+    cover = '<g transform="translate(165 0) scale(.8)">' + orbit() + "</g>"
+    cover += text(54, 127, "wersennyy", 67, INK, 400, -3, MONO)
+    cover += text(58, 181, "ai · linux · networking", 26, BLUE, 400, 0, MONO)
+    cover += label(58, 254, "CURRENT SETUP", "#8997ad", 17)
+    cover += stroke("M218 237v20", "#374253", 1.5)
+    cover += text(240, 254, "MacBook Pro", 24, SLATE)
+    cover += text(391, 254, "14″", 24, SLATE)
+    cover += '<circle cx="447" cy="247" r="2" fill="#72829a"/>'
+    cover += text(466, 254, "macOS", 24, SLATE)
+    compact = '<g transform="translate(40 25) scale(.53)">' + orbit() + "</g>"
+    compact += text(24, 82, "wersennyy", 44, INK, 400, -1.5, MONO)
+    compact += text(26, 123, "ai · linux · networking", 21, BLUE, 400, 0, MONO)
+    compact += label(26, 182, "CURRENT SETUP", "#8997ad", 16)
+    compact += text(26, 215, "MacBook Pro", 21, SLATE)
+    compact += text(159, 215, "14″", 21, SLATE)
+    compact += '<circle cx="203" cy="208" r="2" fill="#72829a"/>'
+    compact += text(218, 215, "macOS", 21, SLATE)
+    for name, width, height, artwork in (
+        ("intro.svg", 1200, 320, cover),
+        ("intro-mobile.svg", 680, 260, compact),
+    ):
+        card(
+            name,
+            width,
+            height,
+            "wersennyy — ai, linux, networking",
+            "Main development machine: MacBook Pro 14-inch running macOS.",
+            artwork,
+            "#0a0e15",
+            False,
+            20,
+        )
     card(
         "wave.svg",
         1200,
@@ -225,33 +233,6 @@ def build_projects():
         body += label(23, 187, caption, BLUE)
         body += stroke("M367 37l13-13m-13 0h13v13", BLUE, 2) + illustration(plugin)
         card(filename, 408, 211, title, desc, body, "url(#project)")
-
-
-def build_stats(values, stamp):
-    body = label(27, 39, "PUBLIC SNAPSHOT", BLUE, 18)
-    body += text(874, 39, f"GitHub REST API · updated {stamp} UTC", 18, SLATE, anchor="end")
-    body += stroke("M27 60h846M302 81v81M604 81v81", LINE, 1.2)
-    icons = [
-        "M5 22V6q0-3 3-3h19v23H8a3.5 3.5 0 0 1 0-7h19M11 4v9l4-3 4 3V4",
-        "M16 2l4.4 9 10 1.5-7.2 7 1.7 10L16 25l-8.9 4.5 1.7-10-7.2-7 10-1.5Z",
-        "M20 28v-3a9 7 0 0 0-18 0v3M11 4a5 5 0 1 1 0 10 5 5 0 1 1 0-10M21 4a5 5 0 0 1 0 10M24 19q6 1 6 8",
-    ]
-    for i, (value, name) in enumerate(values):
-        x = 151 + i * 301
-        digits = len(str(value))
-        size = min(50, 365 // digits)
-        inset = 34 + round(0.28 * size * digits)
-        body += f'<g transform="translate({x - inset} 86)">' + stroke(icons[i], BLUE, 2.4) + "</g>"
-        body += text(x + 14, 120, value, size, INK, 700, -1, anchor="middle")
-        body += text(x, 159, name, 18, SLATE, 700, 0.3, anchor="middle")
-    card(
-        "public-activity.svg",
-        900,
-        190,
-        "Public GitHub activity",
-        "; ".join(f"{name.lower()}: {v}" for v, name in values),
-        body,
-    )
 
 
 def build_contacts():

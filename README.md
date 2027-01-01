@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="assets/midnight/cover.svg" width="100%" alt="wersennyy — ai · linux · networking. Current setup — MacBook Pro 14-inch, macOS" />
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/midnight/intro-mobile.svg" />
+    <img src="assets/midnight/intro.svg" width="100%" alt="wersennyy — ai · linux · networking. Current setup — MacBook Pro 14-inch, macOS" />
+  </picture>
 </div>
 
 ### Selected work
@@ -16,9 +19,13 @@
   <img src="assets/midnight/development.svg" width="408" alt="Languages — Python, JavaScript, HTML and CSS. Git and GitHub — version control and repository workflows. Currently developing skills — artificial intelligence, machine learning and MLOps" />
 </p>
 
-### On GitHub
+### [On GitHub](https://github.com/wersennyy?tab=repositories)
 
-[![Public GitHub activity: repositories, stars and followers](assets/public-activity.svg)](https://github.com/wersennyy?tab=repositories)
+<!-- stats:start -->
+
+<span title="Public snapshot · GitHub REST API · updated 2027-01-01 UTC">**3**&nbsp;public repositories · **3**&nbsp;stars on my projects · **0**&nbsp;followers</span>
+
+<!-- stats:end -->
 
 ### Connect
 
