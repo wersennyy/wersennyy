@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/midnight/intro-mobile.svg" />
-    <img src="assets/midnight/intro.svg" width="100%" alt="wersennyy — ai · linux · networking. Current setup — MacBook Pro 14-inch, macOS" />
+    <source media="(max-width: 640px)" srcset="assets/midnight/orbits-mobile.svg" />
+    <img src="assets/midnight/orbits.svg" width="100%" alt="wersennyy — ai · linux · networking. Current setup — MacBook Pro 14-inch, macOS" />
   </picture>
 </div>
 
@@ -19,13 +19,16 @@
   <img src="assets/midnight/development.svg" width="408" alt="Languages — Python, JavaScript, HTML and CSS. Git and GitHub — version control and repository workflows. Currently developing skills — artificial intelligence, machine learning and MLOps" />
 </p>
 
-### [On GitHub](https://github.com/wersennyy?tab=repositories)
+### On GitHub
 
-<!-- stats:start -->
-
-<span title="Public snapshot · GitHub REST API · updated 2027-01-01 UTC">**3**&nbsp;public repositories · **3**&nbsp;stars on my projects · **0**&nbsp;followers</span>
-
-<!-- stats:end -->
+<p align="center">
+  <a href="https://github.com/wersennyy?tab=repositories">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/midnight/activity-mobile.svg" />
+      <img src="assets/midnight/activity.svg" width="100%" alt="Public GitHub activity: repositories, stars and followers" />
+    </picture>
+  </a>
+</p>
 
 ### Connect
 

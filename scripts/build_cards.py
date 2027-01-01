@@ -3,7 +3,7 @@
 from html import escape
 from pathlib import Path
 
-from orbit import footer, gradient, orbit
+from orbit import footer, gradient, orbit, wordmark
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets" / "midnight"
 ASSETS.mkdir(parents=True, exist_ok=True)
@@ -48,27 +48,34 @@ def card(name, width, height, title, description, body, background="#10151d", bo
 
 
 def build_cover():
-    cover = '<g transform="translate(165 0) scale(.8)">' + orbit() + "</g>"
-    cover += text(54, 127, "wersennyy", 67, INK, 400, -3, MONO)
-    cover += text(58, 181, "ai · linux · networking", 26, BLUE, 400, 0, MONO)
-    cover += label(58, 254, "CURRENT SETUP", "#8997ad", 17)
-    cover += stroke("M218 237v20", "#374253", 1.5)
-    cover += text(240, 254, "MacBook Pro", 24, SLATE)
-    cover += text(391, 254, "14″", 24, SLATE)
-    cover += '<circle cx="447" cy="247" r="2" fill="#72829a"/>'
-    cover += text(466, 254, "macOS", 24, SLATE)
-    compact = '<g transform="translate(40 25) scale(.53)">' + orbit() + "</g>"
-    compact += text(24, 82, "wersennyy", 44, INK, 400, -1.5, MONO)
-    compact += text(26, 123, "ai · linux · networking", 21, BLUE, 400, 0, MONO)
-    compact += label(26, 182, "CURRENT SETUP", "#8997ad", 16)
-    compact += text(26, 215, "MacBook Pro", 21, SLATE)
-    compact += text(159, 215, "14″", 21, SLATE)
-    compact += '<circle cx="203" cy="208" r="2" fill="#72829a"/>'
-    compact += text(218, 215, "macOS", 21, SLATE)
-    for name, width, height, artwork in (
-        ("intro.svg", 1200, 320, cover),
-        ("intro-mobile.svg", 680, 260, compact),
-    ):
+    for name, width, height in (("orbits.svg", 1200, 328), ("orbits-mobile.svg", 680, 280)):
+        mobile = width == 680
+        cx = width // 2
+        artwork = orbit(width, height, 0.57 if mobile else 1, 44 if mobile else 0)
+        artwork += wordmark(cx, 56 if mobile else 86, 0.79 if mobile else 1)
+        artwork += text(
+            cx,
+            146 if mobile else 208,
+            "ai · linux · networking",
+            21 if mobile else 23,
+            "#9bb2d4",
+            400,
+            1 if mobile else 1.8,
+            MONO,
+            "middle",
+        )
+        y = height - 39
+        if mobile:
+            artwork += text(cx, y - 34, "CURRENT SETUP", 16, "#899bb5", 700, 0.8, MONO, "middle")
+            setup_x = cx - 132
+        else:
+            artwork += label(cx - 218, y, "CURRENT SETUP", "#899bb5", 16)
+            artwork += stroke(f"M{cx - 67} {y - 16}v18", "#344259", 1.3)
+            setup_x = cx - 44
+        artwork += text(setup_x, y, "MacBook Pro", 21, SLATE)
+        artwork += text(setup_x + 133, y, "14″", 21, SLATE)
+        artwork += f'<circle cx="{setup_x + 176}" cy="{y - 7}" r="2" fill="#72829a"/>'
+        artwork += text(setup_x + 190, y, "macOS", 21, SLATE)
         card(
             name,
             width,
@@ -76,7 +83,7 @@ def build_cover():
             "wersennyy — ai, linux, networking",
             "Main development machine: MacBook Pro 14-inch running macOS.",
             artwork,
-            "#0a0e15",
+            "#070b12",
             False,
             20,
         )
@@ -233,6 +240,38 @@ def build_projects():
         body += label(23, 187, caption, BLUE)
         body += stroke("M367 37l13-13m-13 0h13v13", BLUE, 2) + illustration(plugin)
         card(filename, 408, 211, title, desc, body, "url(#project)")
+
+
+def build_stats(values, stamp):
+    """Desktop and phone variants use the same snapshot and GitHub link."""
+    icons = [
+        "M5 22V6q0-3 3-3h19v23H8a3.5 3.5 0 0 1 0-7h19M11 4v9l4-3 4 3V4",
+        "M16 2l4.4 9 10 1.5-7.2 7 1.7 10L16 25l-8.9 4.5 1.7-10-7.2-7 10-1.5Z",
+        "M20 28v-3a9 7 0 0 0-18 0v3M11 4a5 5 0 1 1 0 10 5 5 0 1 1 0-10M21 4a5 5 0 0 1 0 10M24 19q6 1 6 8",
+    ]
+    description = "; ".join(f"{name.lower()}: {v}" for v, name in values)
+    updated = f"GitHub REST API · updated {stamp} UTC"
+    wide = label(26, 34, "PUBLIC SNAPSHOT", BLUE, 14)
+    wide += text(874, 34, updated, 15, SLATE, anchor="end")
+    wide += stroke("M26 51h848M300 75v74M600 75v74", LINE, 1.2)
+    small = label(24, 37, "PUBLIC SNAPSHOT", BLUE, 17)
+    small += stroke("M24 55h492M24 127h492M24 199h492M24 271h492", LINE, 1.5)
+    for i, (value, name) in enumerate(values):
+        x = 150 + i * 300
+        digits = len(str(value))
+        size = min(43, 360 // digits)
+        inset = 31 + round(0.28 * size * digits)
+        icon = stroke(icons[i], BLUE, 2.2)
+        wide += f'<g transform="translate({x - inset} 75)">{icon}</g>'
+        wide += text(x + 19, 105, value, size, INK, 700, -1, anchor="middle")
+        wide += text(x, 140, name, 15, SLATE, 700, 0.3, anchor="middle")
+        y = 91 + 72 * i
+        small += f'<g transform="translate(24 {y - 16})">{icon}</g>'
+        small += text(76, y + 7, name, 18, SLATE, 700, 0.3)
+        small += text(515, y + 10, value, min(32, 235 // digits), INK, 700, anchor="end")
+    small += text(24, 304, updated, 17, SLATE)
+    card("activity.svg", 900, 172, "Public GitHub activity", description, wide)
+    card("activity-mobile.svg", 540, 324, "Public GitHub activity", description, small, radius=20)
 
 
 def build_contacts():

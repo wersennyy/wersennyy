@@ -33,9 +33,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update_stats.py
 
-      - name: Save updated totals
+      - name: Save the two dark activity cards
         run: |
-          git add README.md
+          git add assets/midnight/activity.svg assets/midnight/activity-mobile.svg
           if git diff --cached --quiet; then
             exit 0
           fi

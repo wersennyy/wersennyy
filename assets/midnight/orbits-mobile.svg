@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="280" viewBox="0 0 680 280" role="img" aria-labelledby="title desc">
+<title id="title">wersennyy — ai, linux, networking</title><desc id="desc">Main development machine: MacBook Pro 14-inch running macOS.</desc>
+<defs><clipPath id="frame"><rect width="680" height="280" rx="20"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="680" height="280" fill="#070b12"/>
+<defs>
+<linearGradient id="ink" x1="0" x2=".15" y1="0" y2="1">
+ <stop stop-color="#f2f6ff"/><stop offset=".62" stop-color="#d8e3f7"/><stop offset="1" stop-color="#8ba9d6"/>
+</linearGradient>
+<radialGradient id="sphere" cx=".35" cy=".72" r=".766">
+ <stop stop-color="#05070c"/><stop offset=".42" stop-color="#080c14"/>
+ <stop offset=".67" stop-color="#0e1b31"/><stop offset=".85" stop-color="#1b365e"/>
+ <stop offset=".955" stop-color="#416daf"/><stop offset="1" stop-color="#81a6dd"/>
+</radialGradient>
+<linearGradient id="rim" x1="0" y1=".85" x2="1" y2=".15">
+ <stop stop-color="#131a27"/><stop offset=".6" stop-color="#2a466e"/>
+ <stop offset=".9" stop-color="#6a9de7"/><stop offset="1" stop-color="#d6e5ff"/>
+</linearGradient>
+<radialGradient id="aura">
+ <stop stop-color="#3668b6" stop-opacity=".55"/>
+ <stop offset=".52" stop-color="#2c5dad" stop-opacity=".26"/>
+ <stop offset="1" stop-color="#1e4c92" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="ring" x2="1" y2="1">
+ <stop stop-color="#658ec7"/><stop offset=".55" stop-color="#233a63"/><stop offset="1" stop-color="#668ac5"/>
+</linearGradient>
+</defs>
+<g transform="translate(-44 280) rotate(0) scale(0.57)"><g fill="none" stroke="url(#ring)"><circle r="193" opacity="0.8"/><circle r="209" opacity="0.45"/><circle r="252" opacity="0.6"/><circle r="302" opacity="0.62"/><circle r="375" opacity="0.35"/><circle r="337" stroke-dasharray="1 6" stroke-width="2" opacity=".8"/></g><g transform="translate(0 0) rotate(3)"><circle r="297.56" fill="url(#aura)"/><circle r="173" fill="url(#rim)"/><circle r="171.75" fill="url(#sphere)"/></g>
+<g transform="translate(159 -255) rotate(22)"><circle r="89.44" fill="url(#aura)"/><circle r="52" fill="url(#rim)"/><circle r="50.75" fill="url(#sphere)"/></g>
+<g transform="translate(258 -216) rotate(17)"><circle r="20.64" fill="url(#aura)"/><circle r="12" fill="url(#rim)"/><circle r="11.58" fill="url(#sphere)"/></g>
+<g transform="translate(240 -77) rotate(-22)"><circle r="39.56" fill="url(#aura)"/><circle r="23" fill="url(#rim)"/><circle r="22.20" fill="url(#sphere)"/></g>
+<circle cx="339" cy="-160" r="3.5" fill="#7fa2d5"/></g><g transform="translate(724 0) rotate(180) scale(0.57)"><g fill="none" stroke="url(#ring)"><circle r="193" opacity="0.8"/><circle r="209" opacity="0.45"/><circle r="252" opacity="0.6"/><circle r="302" opacity="0.62"/><circle r="375" opacity="0.35"/><circle r="337" stroke-dasharray="1 6" stroke-width="2" opacity=".8"/></g><g transform="translate(0 0) rotate(-9)"><circle r="283.80" fill="url(#aura)"/><circle r="165" fill="url(#rim)"/><circle r="163.75" fill="url(#sphere)"/></g>
+<g transform="translate(227 -199) rotate(-30)"><circle r="75.68" fill="url(#aura)"/><circle r="44" fill="url(#rim)"/><circle r="42.75" fill="url(#sphere)"/></g>
+<g transform="translate(113 -225) rotate(2)"><circle r="13.76" fill="url(#aura)"/><circle r="8" fill="url(#rim)"/><circle r="7.72" fill="url(#sphere)"/></g>
+<g transform="translate(325 -89) rotate(10)"><circle r="20.64" fill="url(#aura)"/><circle r="12" fill="url(#rim)"/><circle r="11.58" fill="url(#sphere)"/></g>
+<circle cx="223" cy="-302" r="3" fill="#7097ce"/></g><g aria-label="wersennyy" transform="translate(340 56) scale(0.79) skewX(-10) translate(-208.5 0)" fill="url(#ink)" fill-rule="evenodd">
+<path transform="translate(0 0)" d="M0 0H11V26C11 37 26 37 26 26V0H37V26C37 37 52 37 52 26V0H63V26C63 44 43 51 31.5 39C20 51 0 44 0 26Z"/>
+<path transform="translate(67 0)" d="M44 26H11C13 37 27 40 34 31L43 35C39 42 32 45 23 45C9 45 0 36 0 22C0 9 10-1 23-1C38-1 47 11 44 26ZM11 18H34C32 5 14 5 11 18Z"/>
+<path transform="translate(116 0)" d="M0 44V20Q0 0 21 0H28V10H22Q11 10 11 21V44Z"/>
+<path transform="translate(148 0)" d="M39 12L29 14C28 10 25 8 19 8C15 8 12 9 12 12C12 15 14 16 24 18C36 20 40 24 40 31C40 40 32 45 20 45C9 45 2 41 0 32L10 30C11 34 15 36 21 36C26 36 29 35 29 32C29 29 26 28 17 26C6 24 1 21 1 13C1 4 9-1 20-1C31-1 37 4 39 12Z"/>
+<path transform="translate(192 0)" d="M44 26H11C13 37 27 40 34 31L43 35C39 42 32 45 23 45C9 45 0 36 0 22C0 9 10-1 23-1C38-1 47 11 44 26ZM11 18H34C32 5 14 5 11 18Z"/>
+<path transform="translate(241 0)" d="M0 44V20C0 7 9-1 21.5-1C34-1 43 7 43 20V44H32V20C32 6 11 6 11 20V44Z"/>
+<path transform="translate(288 0)" d="M0 44V20C0 7 9-1 21.5-1C34-1 43 7 43 20V44H32V20C32 6 11 6 11 20V44Z"/>
+<path transform="translate(335 0)" d="M0 0H11V23C11 37 32 37 32 23V0H43V39C43 54 35 62 19 62H6V52H19Q32 52 32 41V39C21 48 0 43 0 23Z"/>
+<path transform="translate(382 0)" d="M0 0H11V23C11 37 32 37 32 23V0H43V39C43 54 35 62 19 62H6V52H19Q32 52 32 41V39C21 48 0 43 0 23Z"/>
+</g><text x="340" y="146" font-family="Menlo,Consolas,monospace" font-size="21" fill="#9bb2d4" font-weight="400" letter-spacing="1" text-anchor="middle">ai · linux · networking</text>
+<text x="340" y="207" font-family="Menlo,Consolas,monospace" font-size="16" fill="#899bb5" font-weight="700" letter-spacing="0.8" text-anchor="middle">CURRENT SETUP</text>
+<text x="208" y="241" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#a1aec2" font-weight="400" letter-spacing="0" text-anchor="start">MacBook Pro</text>
+<text x="341" y="241" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#a1aec2" font-weight="400" letter-spacing="0" text-anchor="start">14″</text>
+<circle cx="384" cy="234" r="2" fill="#72829a"/><text x="398" y="241" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#a1aec2" font-weight="400" letter-spacing="0" text-anchor="start">macOS</text>
+</g>
+</svg>
