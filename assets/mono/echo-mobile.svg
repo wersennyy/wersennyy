@@ -49,7 +49,7 @@
 <circle cx="3.06" cy="122.46" r="144.84" stroke="#2c2c2c" stroke-width="3.0"/>
 </g></g>
 <text x="340" y="64" font-family="Menlo,Consolas,monospace" font-size="23" fill="#d6d6d6" font-weight="700" letter-spacing="1" text-anchor="middle">ai · linux · networking</text>
-<text x="340" y="156" font-family="Arial,Helvetica,sans-serif" font-size="70" fill="#ededed" font-weight="700" letter-spacing="-3" text-anchor="middle">wersennyy</text>
+<text x="340" y="156" font-family="Arial,Helvetica,sans-serif" font-size="70" fill="#c8c8c8" font-weight="700" letter-spacing="-3" text-anchor="middle">wersennyy</text>
 <text x="340" y="216" font-family="Menlo,Consolas,monospace" font-size="16" fill="#8b8b8b" font-weight="700" letter-spacing="1.8" text-anchor="middle">CURRENT SETUP</text>
 <text x="340" y="248" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#b9b9b9" font-weight="400" letter-spacing="0" text-anchor="middle">MacBook Pro 14″ · macOS</text>
 </g>

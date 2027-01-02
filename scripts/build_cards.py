@@ -68,7 +68,7 @@ def build_cover():
             156 if mobile else 200,
             "wersennyy",
             70 if mobile else 112,
-            "#ededed",
+            "#c8c8c8",
             700,
             -3 if mobile else -5.3,
             anchor="middle",
