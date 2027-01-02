@@ -3,7 +3,7 @@
 from html import escape
 from pathlib import Path
 
-from artwork import footer, geometry, gradient
+from artwork import echo_rings, footer, gradient
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets" / "mono"
 ASSETS.mkdir(parents=True, exist_ok=True)
@@ -48,39 +48,42 @@ def card(name, width, height, title, description, body, background="#121212", bo
 
 
 def build_cover():
-    for name, width, height in (("signal.svg", 1200, 360), ("signal-mobile.svg", 680, 300)):
+    for name, width, height in (("echo.svg", 1200, 360), ("echo-mobile.svg", 680, 300)):
         mobile = width == 680
-        left = 37 if mobile else 76
-        artwork = geometry(width, height, mobile)
+        center = width // 2
+        artwork = echo_rings(width, height, mobile)
         artwork += text(
-            left - 3,
-            125 if mobile else 177,
+            center,
+            64 if mobile else 82,
+            "ai · linux · networking",
+            23 if mobile else 24,
+            "#d6d6d6",
+            700,
+            1,
+            MONO,
+            anchor="middle",
+        )
+        artwork += text(
+            center,
+            156 if mobile else 200,
             "wersennyy",
-            57 if mobile else 78,
+            70 if mobile else 112,
             "#ededed",
             700,
-            -1.6 if mobile else -2.1,
+            -3 if mobile else -5.3,
+            anchor="middle",
         )
         artwork += text(
-            left,
-            166 if mobile else 230,
-            "ai · linux · networking",
-            23 if mobile else 29,
-            "#c8c8c8",
-            400,
-            0.75,
+            center, 216 if mobile else 267, "CURRENT SETUP", 16, "#8b8b8b", 700, 1.8, MONO, anchor="middle"
         )
-        if mobile:
-            artwork += label(left, 226, "CURRENT SETUP", "#989898", 16)
-            x, y = left, 259
-        else:
-            artwork += label(left, 304, "CURRENT SETUP", "#989898", 15)
-            artwork += stroke("M221 290v16", "#484848", 1.2)
-            x, y = left + 165, 304
-        artwork += text(x, y, "MacBook Pro", 20, MUTED)
-        artwork += text(x + 132, y, "14″", 20, MUTED)
-        artwork += f'<circle cx="{x + 172}" cy="{y - 6}" r="2" fill="#737373"/>'
-        artwork += text(x + 187, y, "macOS", 20, MUTED)
+        artwork += text(
+            center,
+            248 if mobile else 299,
+            "MacBook Pro 14″ · macOS",
+            22 if mobile else 23,
+            "#b9b9b9",
+            anchor="middle",
+        )
         card(
             name,
             width,

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="300" viewBox="0 0 680 300" role="img" aria-labelledby="title desc">
+<title id="title">wersennyy — ai, linux, networking</title><desc id="desc">Main development machine: MacBook Pro 14-inch running macOS.</desc>
+<defs><clipPath id="frame"><rect width="680" height="300" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="680" height="300" fill="#050505"/>
+<g fill="none">
+<circle cx="45.90" cy="179.58" r="23.46" stroke="#2c2c2c" stroke-width="1.4"/>
+<circle cx="43.76" cy="175.32" r="29.53" stroke="#313131" stroke-width="1.5"/>
+<circle cx="41.62" cy="171.21" r="35.60" stroke="#3c3c3c" stroke-width="1.6"/>
+<circle cx="39.47" cy="167.24" r="41.67" stroke="#4c4c4c" stroke-width="1.7"/>
+<circle cx="37.33" cy="163.42" r="47.74" stroke="#5f5f5f" stroke-width="1.8"/>
+<circle cx="35.19" cy="159.75" r="53.80" stroke="#737373" stroke-width="1.9"/>
+<circle cx="33.05" cy="156.23" r="59.87" stroke="#868686" stroke-width="1.9"/>
+<circle cx="30.91" cy="152.86" r="65.94" stroke="#979797" stroke-width="2.0"/>
+<circle cx="28.76" cy="149.63" r="72.01" stroke="#a5a5a5" stroke-width="2.1"/>
+<circle cx="26.62" cy="146.55" r="78.08" stroke="#adadad" stroke-width="2.2"/>
+<circle cx="24.48" cy="143.62" r="84.15" stroke="#b0b0b0" stroke-width="2.2"/>
+<circle cx="22.34" cy="140.84" r="90.22" stroke="#adadad" stroke-width="2.3"/>
+<circle cx="20.20" cy="138.21" r="96.29" stroke="#a5a5a5" stroke-width="2.4"/>
+<circle cx="18.05" cy="135.72" r="102.36" stroke="#979797" stroke-width="2.5"/>
+<circle cx="15.91" cy="133.38" r="108.43" stroke="#868686" stroke-width="2.6"/>
+<circle cx="13.77" cy="131.19" r="114.50" stroke="#737373" stroke-width="2.7"/>
+<circle cx="11.63" cy="129.15" r="120.56" stroke="#5f5f5f" stroke-width="2.7"/>
+<circle cx="9.49" cy="127.26" r="126.63" stroke="#4c4c4c" stroke-width="2.8"/>
+<circle cx="7.34" cy="125.51" r="132.70" stroke="#3c3c3c" stroke-width="2.9"/>
+<circle cx="5.20" cy="123.91" r="138.77" stroke="#313131" stroke-width="3.0"/>
+<circle cx="3.06" cy="122.46" r="144.84" stroke="#2c2c2c" stroke-width="3.0"/>
+<g transform="translate(680 300) rotate(180)">
+<circle cx="45.90" cy="179.58" r="23.46" stroke="#2c2c2c" stroke-width="1.4"/>
+<circle cx="43.76" cy="175.32" r="29.53" stroke="#313131" stroke-width="1.5"/>
+<circle cx="41.62" cy="171.21" r="35.60" stroke="#3c3c3c" stroke-width="1.6"/>
+<circle cx="39.47" cy="167.24" r="41.67" stroke="#4c4c4c" stroke-width="1.7"/>
+<circle cx="37.33" cy="163.42" r="47.74" stroke="#5f5f5f" stroke-width="1.8"/>
+<circle cx="35.19" cy="159.75" r="53.80" stroke="#737373" stroke-width="1.9"/>
+<circle cx="33.05" cy="156.23" r="59.87" stroke="#868686" stroke-width="1.9"/>
+<circle cx="30.91" cy="152.86" r="65.94" stroke="#979797" stroke-width="2.0"/>
+<circle cx="28.76" cy="149.63" r="72.01" stroke="#a5a5a5" stroke-width="2.1"/>
+<circle cx="26.62" cy="146.55" r="78.08" stroke="#adadad" stroke-width="2.2"/>
+<circle cx="24.48" cy="143.62" r="84.15" stroke="#b0b0b0" stroke-width="2.2"/>
+<circle cx="22.34" cy="140.84" r="90.22" stroke="#adadad" stroke-width="2.3"/>
+<circle cx="20.20" cy="138.21" r="96.29" stroke="#a5a5a5" stroke-width="2.4"/>
+<circle cx="18.05" cy="135.72" r="102.36" stroke="#979797" stroke-width="2.5"/>
+<circle cx="15.91" cy="133.38" r="108.43" stroke="#868686" stroke-width="2.6"/>
+<circle cx="13.77" cy="131.19" r="114.50" stroke="#737373" stroke-width="2.7"/>
+<circle cx="11.63" cy="129.15" r="120.56" stroke="#5f5f5f" stroke-width="2.7"/>
+<circle cx="9.49" cy="127.26" r="126.63" stroke="#4c4c4c" stroke-width="2.8"/>
+<circle cx="7.34" cy="125.51" r="132.70" stroke="#3c3c3c" stroke-width="2.9"/>
+<circle cx="5.20" cy="123.91" r="138.77" stroke="#313131" stroke-width="3.0"/>
+<circle cx="3.06" cy="122.46" r="144.84" stroke="#2c2c2c" stroke-width="3.0"/>
+</g></g>
+<text x="340" y="64" font-family="Menlo,Consolas,monospace" font-size="23" fill="#d6d6d6" font-weight="700" letter-spacing="1" text-anchor="middle">ai · linux · networking</text>
+<text x="340" y="156" font-family="Arial,Helvetica,sans-serif" font-size="70" fill="#ededed" font-weight="700" letter-spacing="-3" text-anchor="middle">wersennyy</text>
+<text x="340" y="216" font-family="Menlo,Consolas,monospace" font-size="16" fill="#8b8b8b" font-weight="700" letter-spacing="1.8" text-anchor="middle">CURRENT SETUP</text>
+<text x="340" y="248" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#b9b9b9" font-weight="400" letter-spacing="0" text-anchor="middle">MacBook Pro 14″ · macOS</text>
+</g>
+</svg>

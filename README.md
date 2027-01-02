@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/mono/signal-mobile.svg" />
-    <img src="assets/mono/signal.svg" width="100%" alt="wersennyy — ai · linux · networking. Current setup — MacBook Pro 14-inch, macOS" />
+    <source media="(max-width: 640px)" srcset="assets/mono/echo-mobile.svg" />
+    <img src="assets/mono/echo.svg" width="100%" alt="wersennyy — ai · linux · networking. Current setup — MacBook Pro 14-inch, macOS" />
   </picture>
 </div>
 
