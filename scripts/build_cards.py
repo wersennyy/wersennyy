@@ -91,9 +91,8 @@ def build_cover():
             "wersennyy — ai, linux, networking",
             "Main development machine: MacBook Pro 14-inch running macOS.",
             artwork,
-            "#050505",
-            False,
-            18,
+            border=False,
+            radius=18,
         )
     card(
         "wave.svg",

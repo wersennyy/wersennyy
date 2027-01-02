@@ -2,7 +2,7 @@
 <title id="title">wersennyy — ai, linux, networking</title><desc id="desc">Main development machine: MacBook Pro 14-inch running macOS.</desc>
 <defs><clipPath id="frame"><rect width="1200" height="360" rx="18"/></clipPath></defs>
 <g clip-path="url(#frame)">
-<rect width="1200" height="360" fill="#050505"/>
+<rect width="1200" height="360" fill="#121212"/>
 <g fill="none">
 <circle cx="90.00" cy="238.00" r="46.00" stroke="#2c2c2c" stroke-width="1.4"/>
 <circle cx="87.00" cy="232.00" r="54.50" stroke="#2f2f2f" stroke-width="1.5"/>
