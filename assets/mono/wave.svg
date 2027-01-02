@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img" aria-labelledby="title desc">
-<title id="title">Конец страницы</title><desc id="desc">Тонкие синие линии на тёмном фоне.</desc>
+<title id="title">Конец страницы</title><desc id="desc">Тонкие серые линии на тёмном фоне.</desc>
 <defs><clipPath id="frame"><rect width="1200" height="100" rx="14"/></clipPath></defs>
 <g clip-path="url(#frame)">
-<rect width="1200" height="100" fill="#0d1117"/>
-<defs><linearGradient id="wave" x2="1" y2="0"><stop offset="0.00" stop-color="#0d1117"/><stop offset="0.25" stop-color="#203968"/><stop offset="0.50" stop-color="#4672b1"/><stop offset="0.75" stop-color="#203968"/><stop offset="1.00" stop-color="#0d1117"/></linearGradient></defs><g fill="none" stroke="url(#wave)" stroke-width="1" opacity=".7">
+<rect width="1200" height="100" fill="#0d0d0d"/>
+<defs><linearGradient id="wave" x2="1" y2="0"><stop offset="0.00" stop-color="#0d0d0d"/><stop offset="0.25" stop-color="#393939"/><stop offset="0.50" stop-color="#9a9a9a"/><stop offset="0.75" stop-color="#393939"/><stop offset="1.00" stop-color="#0d0d0d"/></linearGradient></defs><g fill="none" stroke="url(#wave)" stroke-width="1" opacity=".7">
 <path d="M0 50 C240 154 352 -94 600 50 S960 -54 1200 50"/>
 <path d="M0 50 C240 147 352 -83 600 50 S960 -47 1200 50"/>
 <path d="M0 50 C240 140 352 -72 600 50 S960 -40 1200 50"/>

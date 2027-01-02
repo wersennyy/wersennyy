@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="266" height="72" viewBox="0 0 266 72" role="img" aria-labelledby="title desc">
+<title id="title">Telegram</title><desc id="desc">Open the existing Telegram profile</desc>
+<defs><clipPath id="frame"><rect width="266" height="72" rx="14"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="266" height="72" fill="#121212"/>
+<g transform="translate(24 20)"><path d="M2 15L30 4 24 29 14 21 9 25 8 18Z M8 18L23 10 14 21" fill="none" stroke="#c4c4c4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="72" y="44" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#e9e9e9" font-weight="700" letter-spacing="-0.5" text-anchor="start">Telegram</text>
+<path d="M226 43l14-14m-13 0h13v13" fill="none" stroke="#c4c4c4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g><rect x=".6" y=".6" width="264.8" height="70.8" rx="14" fill="none" stroke="#323232" stroke-width="1.2"/>
+</svg>

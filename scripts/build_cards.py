@@ -1,16 +1,16 @@
-"""Generate the midnight profile artwork using only the standard library."""
+"""Generate the mono profile artwork using only the standard library."""
 
 from html import escape
 from pathlib import Path
 
 from artwork import footer, geometry, gradient
 
-ASSETS = Path(__file__).resolve().parents[1] / "assets" / "midnight"
+ASSETS = Path(__file__).resolve().parents[1] / "assets" / "mono"
 ASSETS.mkdir(parents=True, exist_ok=True)
-INK = "#e0e6f0"
-BLUE = "#80a5dc"
-SLATE = "#a1aec2"
-LINE = "#252e3c"
+INK = "#e9e9e9"
+SILVER = "#c4c4c4"
+MUTED = "#aeaeae"
+LINE = "#2c2c2c"
 MONO = "Menlo,Consolas,monospace"
 SANS = "Arial,Helvetica,sans-serif"
 
@@ -22,7 +22,7 @@ def text(x, y, value, size, color=INK, weight=400, spacing=0, font=SANS, anchor=
     )
 
 
-def label(x, y, value, color=BLUE, size=11):
+def label(x, y, value, color=SILVER, size=11):
     return text(x, y, value, size, color, 700, 0.8, MONO)
 
 
@@ -30,9 +30,9 @@ def stroke(d, color, width=2):
     return f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round"/>\n'
 
 
-def card(name, width, height, title, description, body, background="#10151d", border=True, radius=14):
+def card(name, width, height, title, description, body, background="#121212", border=True, radius=14):
     outline = (
-        f'<rect x=".6" y=".6" width="{width - 1.2}" height="{height - 1.2}" rx="{radius}" fill="none" stroke="#262f3c" stroke-width="1.2"/>'
+        f'<rect x=".6" y=".6" width="{width - 1.2}" height="{height - 1.2}" rx="{radius}" fill="none" stroke="#323232" stroke-width="1.2"/>'
         if border
         else ""
     )
@@ -57,7 +57,7 @@ def build_cover():
             125 if mobile else 177,
             "wersennyy",
             57 if mobile else 78,
-            "#f4f6fb",
+            "#ededed",
             700,
             -1.6 if mobile else -2.1,
         )
@@ -66,21 +66,21 @@ def build_cover():
             166 if mobile else 230,
             "ai · linux · networking",
             23 if mobile else 29,
-            "#a2cdf7",
+            "#c8c8c8",
             400,
             0.75,
         )
         if mobile:
-            artwork += label(left, 226, "CURRENT SETUP", "#90a0b5", 16)
+            artwork += label(left, 226, "CURRENT SETUP", "#989898", 16)
             x, y = left, 259
         else:
-            artwork += label(left, 304, "CURRENT SETUP", "#90a0b5", 15)
-            artwork += stroke("M221 290v16", "#3e495c", 1.2)
+            artwork += label(left, 304, "CURRENT SETUP", "#989898", 15)
+            artwork += stroke("M221 290v16", "#484848", 1.2)
             x, y = left + 165, 304
-        artwork += text(x, y, "MacBook Pro", 20, SLATE)
-        artwork += text(x + 132, y, "14″", 20, SLATE)
-        artwork += f'<circle cx="{x + 172}" cy="{y - 6}" r="2" fill="#718096"/>'
-        artwork += text(x + 187, y, "macOS", 20, SLATE)
+        artwork += text(x, y, "MacBook Pro", 20, MUTED)
+        artwork += text(x + 132, y, "14″", 20, MUTED)
+        artwork += f'<circle cx="{x + 172}" cy="{y - 6}" r="2" fill="#737373"/>'
+        artwork += text(x + 187, y, "macOS", 20, MUTED)
         card(
             name,
             width,
@@ -88,7 +88,7 @@ def build_cover():
             "wersennyy — ai, linux, networking",
             "Main development machine: MacBook Pro 14-inch running macOS.",
             artwork,
-            "#07090d",
+            "#050505",
             False,
             18,
         )
@@ -97,9 +97,9 @@ def build_cover():
         1200,
         100,
         "Конец страницы",
-        "Тонкие синие линии на тёмном фоне.",
+        "Тонкие серые линии на тёмном фоне.",
         footer(),
-        "#0d1117",
+        "#0d0d0d",
         False,
         14,
     )
@@ -116,18 +116,18 @@ ICONS = {
 
 
 def skill(icon, status, title, tags, lines, desc):
-    row = '<rect x="22" y="23" width="46" height="46" rx="12" fill="#121e30" stroke="#253651"/>'
-    row += '<g transform="translate(29 30)">' + stroke(ICONS[icon], BLUE, 1.9) + "</g>"
+    row = '<rect x="22" y="23" width="46" height="46" rx="12" fill="#1d1d1d" stroke="#383838"/>'
+    row += '<g transform="translate(29 30)">' + stroke(ICONS[icon], SILVER, 1.9) + "</g>"
     row += label(83, 37, status)
     row += text(82, 64, title, 21, INK, 700, -0.55)
     x = 23
     for i, (tag, w) in enumerate(tags):
         if i:
-            row += f'<circle cx="{x - 10}" cy="92" r="2" fill="#496087"/>'
-        row += text(x, 97, tag, 15, "#b8c9e2", 700, -0.2)
+            row += f'<circle cx="{x - 10}" cy="92" r="2" fill="#676767"/>'
+        row += text(x, 97, tag, 15, "#d1d1d1", 700, -0.2)
         x += w + 20
     for i, line in enumerate(lines):
-        row += text(23, 122 + i * 20, line, 15, SLATE)
+        row += text(23, 122 + i * 20, line, 15, MUTED)
     return row, desc
 
 
@@ -196,21 +196,21 @@ def illustration(plugin):
     # A stack of indexed notes, or a stack of network appliances.
     body = '<g transform="translate(277 62)" stroke-linejoin="round">'
     for i in [2, 1, 0]:
-        edge = ["#6b93cd", "#436597", "#2c446c"][i]
+        edge = ["#aaaaaa", "#727272", "#505050"][i]
         depth = 5 if plugin else 15
         body += f'<g transform="translate(0 {i * 21})" stroke="{edge}" stroke-width="1.2">'
-        body += f'<path d="M0 28v{depth}l53 27 53-27v-{depth}Z" fill="#0c1525"/>'
+        body += f'<path d="M0 28v{depth}l53 27 53-27v-{depth}Z" fill="#111111"/>'
         body += f'<path d="M53 55v{depth}"/>'
         body += '<path d="M0 28 53 1 106 28 53 55Z" fill="url(#metal)"/>'
         if not plugin:
-            body += stroke("M10 40l12 6m8 4 1 .5m5 2.5 1 .5", BLUE, 2)
+            body += stroke("M10 40l12 6m8 4 1 .5m5 2.5 1 .5", SILVER, 2)
             body += stroke("M63 57l34-17", edge, 1.5)
         body += "</g>"
     if plugin:
-        body += stroke("M28 27l28-14M37 32l28-14M46 37l16-8", "#708fbd", 2)
-        body += stroke("M92 75l18 18", "#0c121c", 9) + stroke("M92 75l18 18", BLUE, 5)
-        body += '<circle cx="77" cy="60" r="23" fill="#101e34" fill-opacity=".92" stroke="#070f1c" stroke-width="7"/><circle cx="77" cy="60" r="23" fill="none" stroke="#8bacdf" stroke-width="3"/>'
-        body += stroke("M65 60q0-9 10-12", "#5981b9", 2)
+        body += stroke("M28 27l28-14M37 32l28-14M46 37l16-8", "#a0a0a0", 2)
+        body += stroke("M92 75l18 18", "#0c0c0c", 9) + stroke("M92 75l18 18", SILVER, 5)
+        body += '<circle cx="77" cy="60" r="23" fill="#1c1c1c" fill-opacity=".92" stroke="#0c0c0c" stroke-width="7"/><circle cx="77" cy="60" r="23" fill="none" stroke="#c5c5c5" stroke-width="3"/>'
+        body += stroke("M65 60q0-9 10-12", "#858585", 2)
     return body + "</g>"
 
 
@@ -235,15 +235,15 @@ def build_projects():
             "LINUX · BASH · NETWORKING",
         ),
     ]:
-        colors = ["0d131e", "0e1726", "14243f"] if plugin else ["0e1219", "10151d", "152031"]
+        colors = ["0d0d0d", "141414", "222222"] if plugin else ["0e0e0e", "121212", "1b1b1b"]
         body = "<defs>" + gradient("project", colors, 'x1="0" y1="1" x2="1" y2="0"')
-        body += gradient("metal", ["233d68", "0f1c31"], 'x2=".6" y2="1"') + "</defs>"
-        body += label(23, 32, eyebrow, BLUE)
+        body += gradient("metal", ["464646", "181818"], 'x2=".6" y2="1"') + "</defs>"
+        body += label(23, 32, eyebrow, SILVER)
         body += text(22, 79, title, 30 if plugin else 25, INK, 700, -1)
         for i, line in enumerate(lines):
-            body += text(23, 116 + 23 * i, line, 15.5, SLATE)
-        body += label(23, 187, caption, BLUE)
-        body += stroke("M367 37l13-13m-13 0h13v13", BLUE, 2) + illustration(plugin)
+            body += text(23, 116 + 23 * i, line, 15.5, MUTED)
+        body += label(23, 187, caption, SILVER)
+        body += stroke("M367 37l13-13m-13 0h13v13", SILVER, 2) + illustration(plugin)
         card(filename, 408, 211, title, desc, body, "url(#project)")
 
 
@@ -256,25 +256,25 @@ def build_stats(values, stamp):
     ]
     description = "; ".join(f"{name.lower()}: {v}" for v, name in values)
     updated = f"GitHub REST API · updated {stamp} UTC"
-    wide = label(26, 34, "PUBLIC SNAPSHOT", BLUE, 14)
-    wide += text(874, 34, updated, 15, SLATE, anchor="end")
+    wide = label(26, 34, "PUBLIC SNAPSHOT", SILVER, 14)
+    wide += text(874, 34, updated, 15, MUTED, anchor="end")
     wide += stroke("M26 51h848M300 75v74M600 75v74", LINE, 1.2)
-    small = label(24, 37, "PUBLIC SNAPSHOT", BLUE, 17)
+    small = label(24, 37, "PUBLIC SNAPSHOT", SILVER, 17)
     small += stroke("M24 55h492M24 127h492M24 199h492M24 271h492", LINE, 1.5)
     for i, (value, name) in enumerate(values):
         x = 150 + i * 300
         digits = len(str(value))
         size = min(43, 360 // digits)
         inset = 31 + round(0.28 * size * digits)
-        icon = stroke(icons[i], BLUE, 2.2)
+        icon = stroke(icons[i], SILVER, 2.2)
         wide += f'<g transform="translate({x - inset} 75)">{icon}</g>'
         wide += text(x + 19, 105, value, size, INK, 700, -1, anchor="middle")
-        wide += text(x, 140, name, 15, SLATE, 700, 0.3, anchor="middle")
+        wide += text(x, 140, name, 15, MUTED, 700, 0.3, anchor="middle")
         y = 91 + 72 * i
         small += f'<g transform="translate(24 {y - 16})">{icon}</g>'
-        small += text(76, y + 7, name, 18, SLATE, 700, 0.3)
+        small += text(76, y + 7, name, 18, MUTED, 700, 0.3)
         small += text(515, y + 10, value, min(32, 235 // digits), INK, 700, anchor="end")
-    small += text(24, 304, updated, 17, SLATE)
+    small += text(24, 304, updated, 17, MUTED)
     card("activity.svg", 900, 172, "Public GitHub activity", description, wide)
     card("activity-mobile.svg", 540, 324, "Public GitHub activity", description, small, radius=20)
 
@@ -286,8 +286,8 @@ def build_contacts():
         "Stepik": "M2 10L16 3 30 10 16 17Z M7 14V23Q16 30 25 23V14M30 10V22",
     }
     for name, d in icons.items():
-        body = '<g transform="translate(24 20)">' + stroke(d, BLUE, 2.4) + "</g>"
-        body += text(72, 44, name, 24, INK, 700, -0.5) + stroke("M226 43l14-14m-13 0h13v13", BLUE, 2.5)
+        body = '<g transform="translate(24 20)">' + stroke(d, SILVER, 2.4) + "</g>"
+        body += text(72, 44, name, 24, INK, 700, -0.5) + stroke("M226 43l14-14m-13 0h13v13", SILVER, 2.5)
         card(f"link-{name.lower()}.svg", 266, 72, name, f"Open the existing {name} profile", body)
 
 

@@ -67,41 +67,41 @@ def geometry(width, height, mobile):
     transform = "translate(162 0) scale(.46 .89)" if mobile else "translate(0 0)"
     mark = "translate(37 34) scale(.75)" if mobile else "translate(76 58) scale(.92)"
     fills = (
-        gradient("blue", ["9adaff", "416df4"])
-        + gradient("ice", ["e0e9fa", "87aacd"])
-        + gradient("iris", ["73dfed", "6485ff"])
+        gradient("disc", ["f2f2f2", "b2b2b2"])
+        + gradient("tile", ["c9c9c9", "7d7d7d"])
+        + gradient("peak", ["a4a4a4", "484848"])
     )
     return f"""<defs>
 <pattern id="grid" width="{step}" height="{step}" patternUnits="userSpaceOnUse" x="7" y="12">
-  <circle cx="2" cy="2" r="1.15" fill="#414b5b"/>
+  <circle cx="2" cy="2" r="1.15" fill="#444444"/>
 </pattern>
 <linearGradient id="lines" x1="0" y1=".9" x2="1" y2=".15">
-  <stop stop-color="#5572ce"/>
-  <stop offset=".39" stop-color="#6eacff"/>
-  <stop offset=".68" stop-color="#86e4ef"/>
-  <stop offset="1" stop-color="#537cdd"/>
+  <stop stop-color="#5d5d5d"/>
+  <stop offset=".39" stop-color="#b6b6b6"/>
+  <stop offset=".68" stop-color="#e3e3e3"/>
+  <stop offset="1" stop-color="#6b6b6b"/>
 </linearGradient>
 <radialGradient id="quiet" cx="24%" cy="59%" r="52%">
-  <stop offset=".29" stop-color="#07090d"/>
-  <stop offset=".95" stop-color="#07090d" stop-opacity="0"/>
+  <stop offset=".29" stop-color="#050505"/>
+  <stop offset=".95" stop-color="#050505" stop-opacity="0"/>
 </radialGradient>
 {fills}</defs>
 <rect width="{width}" height="{height}" fill="url(#grid)" opacity=".6"/>
 <rect width="{width}" height="{height}" fill="url(#quiet)"/>
-<circle cx="{width - 63}" cy="-12" r="{135 if mobile else 232}" stroke="#3b5376" fill="none" stroke-width="1.4"/>
+<circle cx="{width - 63}" cy="-12" r="{135 if mobile else 232}" stroke="#454545" fill="none" stroke-width="1.4"/>
 <g transform="{transform}" stroke="url(#lines)" fill="none" stroke-width="{2.45 if mobile else 1.8}">
 {ribbon()}
 </g>
 <g transform="{mark}">
-  <circle cx="18" cy="18" r="18" fill="url(#blue)"/>
-  <rect x="49" y="1" width="34" height="34" fill="url(#ice)"/>
-  <path d="M95 35l20-35 20 35z" fill="url(#iris)"/>
+  <circle cx="18" cy="18" r="18" fill="url(#disc)"/>
+  <rect x="49" y="1" width="34" height="34" fill="url(#tile)"/>
+  <path d="M95 35l20-35 20 35z" fill="url(#peak)"/>
 </g>
 """
 
 
 def footer():
-    ink = gradient("wave", ["0d1117", "203968", "4672b1", "203968", "0d1117"], 'x2="1" y2="0"')
+    ink = gradient("wave", ["0d0d0d", "393939", "9a9a9a", "393939", "0d0d0d"], 'x2="1" y2="0"')
     body = f'<defs>{ink}</defs><g fill="none" stroke="url(#wave)" stroke-width="1" opacity=".7">\n'
     for i in range(19):
         body += (
